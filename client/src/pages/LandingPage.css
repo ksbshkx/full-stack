@@ -1,0 +1,40 @@
+.landing {
+  height: 100%; overflow: hidden;
+  background-color: var(--color-gray-100);
+}
+
+.landing__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.landing__logo-big {
+  font-family: var(--font-pixel);
+  font-size: 250px;
+  font-weight: 700;
+  color: var(--color-red-primary);
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+.landing__texts {
+  display: flex;
+  gap: 80px;
+  max-width: 1000px;
+}
+
+.landing__text-block {
+  flex: 1;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-gray-900);
+}
+
+.landing__accent {
+  color: var(--color-red-primary);
+  font-weight: 500;
+}

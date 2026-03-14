@@ -1,0 +1,140 @@
+.preview {
+  height: 100%; overflow-y: auto;
+  background-color: var(--color-gray-100);
+}
+
+.preview__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+.preview__cards {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.preview__card {
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  padding: 28px 32px;
+  position: relative;
+}
+
+.preview__card-question {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+  color: var(--color-gray-900);
+}
+
+.preview__card-answer {
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--color-gray-800);
+}
+
+.preview__card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.preview__card-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s;
+}
+
+.preview__card-btn:hover {
+  background-color: var(--color-gray-300);
+}
+
+.preview__study-link {
+  margin-top: 32px;
+  font-size: 16px;
+  color: var(--color-gray-900);
+  transition: color 0.2s;
+}
+
+.preview__study-link:hover {
+  color: var(--color-red-primary);
+}
+
+.preview__status {
+  margin-top: 24px;
+  font-size: 16px;
+  color: var(--color-gray-500);
+}
+
+.preview__status--error {
+  color: var(--color-red-primary);
+}
+
+.preview__card-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preview__card-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.preview__card-textarea:focus {
+  outline: none;
+  border-color: var(--color-red-primary);
+}
+
+.preview__card-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.preview__card-save-btn {
+  padding: 8px 20px;
+  background-color: var(--color-red-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.preview__card-save-btn:hover {
+  background-color: var(--color-red-hover);
+}
+
+.preview__card-cancel-btn {
+  padding: 8px 20px;
+  background-color: var(--color-gray-300);
+  color: var(--color-gray-900);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.preview__card-cancel-btn:hover {
+  background-color: var(--color-gray-400);
+}
